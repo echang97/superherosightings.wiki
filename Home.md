@@ -24,6 +24,7 @@ Welcome to the wiki!
         * Require deduplication of file names
     * Add a `img src` to the Thymeleaf for each loop
 * My limited expertise with JavaScript and the Google Maps API meant that I couldn't get Google Maps to display multiple pins
+    * The loop meant to add multiple pins seems to only care about the first element in the array.
 * Validating dates would be possible in JS. Again, limited JS knowledge
     * Validating everything through Spring would also take additional time to implement
 * When visiting Hero Details, it displays the locations but not the sighting it's referencing
