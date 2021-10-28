@@ -1,11 +1,11 @@
 Welcome to the wiki!
 
 # Assumptions
-Last 10 Sightings should be sorted by date, then id
-Location coords will be represented by two decimal values: latitude and longitude
-Location and Superpower are independent entities
-Heroes, Sighting, and Organization are dependent on one or more entities
-Deletion confirmation will be handled by an extra page or JavaScript
+* Last 10 Sightings should be sorted by date, then id
+* Location coords will be represented by two decimal values: latitude and longitude
+* Location and Superpower are independent entities
+* Heroes, Sighting, and Organization are dependent on one or more entities
+* Deletion confirmation will be handled by an extra page or JavaScript
 
 # Implemented
 * CRUD (Create, Read, Update, Delete) operations were successfully implemented for all DTOs
