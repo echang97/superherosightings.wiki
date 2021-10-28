@@ -1,7 +1,10 @@
 ## Data Fields
 name (String) - Name of the Hero
+
 description (String) - Description of the Hero
+
 superpower (Superpower) - Superpower assigned to the Hero
+
 superpowerId (int) - ID of the Superpower
 
 ## Adding a Hero
