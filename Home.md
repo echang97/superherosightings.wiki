@@ -28,5 +28,5 @@ Welcome to the wiki!
 * Validating dates would be possible in JS. Again, limited JS knowledge
     * Validating everything through Spring would also take additional time to implement
 * When visiting Hero Details, it displays the locations but not the sighting it's referencing
-* Does not delete an Organization or Sighting when it no longer has Heroes
+* ~Does not delete an Organization or Sighting when it no longer has Heroes~ Resolved 10/29/2021
 * I'm not very good at designing nice looking websites
